@@ -1,0 +1,44 @@
+{
+  "name": "qr-payload-utils",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript encoder and safe parser for QR code payloads (Wi-Fi, vCard, MeCard, iCalendar, SMS, Email, Geo, WhatsApp, Crypto).",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "qr-code",
+    "qrcode",
+    "qr-payload",
+    "wifi-qr",
+    "vcard",
+    "mecard",
+    "icalendar",
+    "parser",
+    "typescript",
+    "zero-dependency"
+  ],
+  "homepage": "https://qrstudiofree.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rick-1-svg/qr-payload-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rick-1-svg/qr-payload-utils/issues"
+  },
+  "author": "QR Studio Free (https://qrstudiofree.com)",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}
